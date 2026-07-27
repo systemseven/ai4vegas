@@ -1,0 +1,13 @@
+[project]
+name = "vegas"
+version = "0.1.0"
+description = "Vegas — a Slack-connected Agno dev agent"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "agno[os,slack]>=1.5",
+    "openai",
+    "PyGithub",
+    "python-dotenv",
+    "requests",
+]
