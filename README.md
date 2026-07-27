@@ -2,6 +2,8 @@
 
 Vegas is a Slack-connected dev agent built with [Agno AgentOS](https://docs.agno.com/agent-os/introduction). It reads Linear tickets, implements changes in a local git workspace, pushes to GitHub, opens a pull request, and reports back in Slack.
 
+If you're interested in AI Engineering or AI Operations classes or AI consulting please visit [Overclock Accelerator](https://overclockaccelerator.com)
+
 ## Prerequisites
 
 - Python 3.11+
